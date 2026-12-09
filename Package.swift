@@ -1,9 +1,9 @@
 // swift-tools-version:5.5
 import PackageDescription
 
-let releaseName = "v2.6.2"
-let checksumEvsKit = "16d9e44a5c3cfa84397ca232c466af0b4b7ace7527d494970f22394303db76ea"
-let checksumNativeEvsKit = "548d69d7f90b28df339afaad265e9c626154200c2f6d78b85e36b779f5e44559"
+let releaseName = "v2.6.3"
+let checksumEvsKit = "aada0ce1b62a81ae85f4040da776cddb6d1abe4fa9af80bd7f4d4161d82c73c4"
+let checksumNativeEvsKit = "fa872c02b839eedcf48a8bf159c04427cf320c2425b0839e994cf9952359b97a"
 
 
 let package = Package(
